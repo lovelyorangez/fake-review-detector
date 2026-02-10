@@ -1,6 +1,5 @@
 streamlit
-tensorflow-cpu
+tensorflow
 pandas
 numpy
 scikit-learn
-pickle5
