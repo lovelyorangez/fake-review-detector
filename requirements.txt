@@ -1,0 +1,6 @@
+streamlit
+tensorflow-cpu
+pandas
+numpy
+scikit-learn
+pickle5

@@ -1,0 +1,4 @@
+sienv/
+__pycache__/
+*.pkl
+.DS_Store
